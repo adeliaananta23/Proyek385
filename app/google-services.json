@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "650955890268",
+    "firebase_url": "https://proyekakhir-7038a-default-rtdb.firebaseio.com",
+    "project_id": "proyekakhir-7038a",
+    "storage_bucket": "proyekakhir-7038a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:650955890268:android:ea1a120de48cbc845c1099",
+        "android_client_info": {
+          "package_name": "com.adel.proyek385"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrx0DBhAN4K37V1i8L4WnQPsRM4i71B94"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
